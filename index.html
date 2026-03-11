@@ -3,13 +3,27 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>My API Project</title>
-  <link  rel="stylesheet" href="css/styles.css">
+  <meta name="viewport" content="width=device-width initial-scale=1.0">
+  <title>My Open API Project</title>
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 
-
 <body>
-  <script src="js/index.js">
-  </script>
+
+  <div class="container">
+    <h1>Weather App</h1>
+    <form id="weatherForm">
+      <input type="text" id="cityInput" placeholder="Input A City"/>
+      <button type="submit">Get Weather</button>
+    </form> 
+    <div id="weatherResults">
+      <!-- weather will appear here-->
+    </div>
+  </div>
+
+  
+  <script src="js/index.js"></script>
+
 </body>
+
 </html>
