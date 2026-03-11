@@ -1,0 +1,68 @@
+body{
+  font-family: sans-serif;
+  text-align: center;
+  background: linear-gradient(to right, rgb(18, 18, 104), lightblue);
+  color: black;
+  margin: 0;
+  padding: 1 rem;
+}
+
+.container {
+  max-width: 20rem;
+  margin: 2.5rem auto;
+  background-color: lightpink;
+  padding: 1rem;
+  border-radius: .5rem;
+}
+
+h1{
+  font-size: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+form{
+  display: flex;
+  gap: .5rem;
+}
+
+input{
+  flex: 1;
+  padding: .5rem;
+  border: .1rem solid lightslategray;
+  border-radius: .25rem;
+}
+
+button{
+  padding: 1rem 1.25rem;
+  border: none;
+  background:rgb(132, 132, 192);
+  color:aliceblue;
+  border-radius: .25rem;
+}
+
+button:hover{
+  background: blue;
+}
+
+#weatherResults{
+  margin-top: 1.25rem;
+  text-align: left;
+}
+
+#weatherResults h2{
+  text-align: center;
+}
+
+
+.results{
+  width: 50%;
+  margin: auto;
+}
+
+
+.weatherResult{
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  text-wrap: nowrap;
+}
